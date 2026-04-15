@@ -2,8 +2,8 @@
 using namespace std;
 
 struct Node {
-    int coeff;
-    int exp;
+    int coeff; 
+    int exp;   
     Node* next;
 };
 
